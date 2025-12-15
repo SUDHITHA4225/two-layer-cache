@@ -43,7 +43,7 @@ Oracle (Slow Data Source)
 - **Containerization**: Docker (Redis)
 
 ---
-## 📂 Project Structure
+## Project Structure
 
 two-layer-cache/
 │
@@ -64,10 +64,9 @@ two-layer-cache/
 
 ---
 
-## 🚀 Setup & Run Instructions
+##  Setup & Run Instructions
 
 1)Clone Repository
-```bash
 git clone https://github.com/<your-username>/two-layer-cache.git
 cd two-layer-cache
 2️) Install Dependencies
@@ -114,8 +113,9 @@ l2_hits	Requests served from Redis
 cache_misses	Requests that reached the Oracle
 stampedes_prevented	Concurrent requests blocked by Redis lock
 l1_evictions	Items evicted due to LRU policy
-🧪 Demonstration Screenshots
-🔸 Cache Miss (Oracle Fetch)
+---
+## Demonstration Screenshots
+* Cache Miss (Oracle Fetch)
 screenshots/cache-miss-oracle.png
 
 
